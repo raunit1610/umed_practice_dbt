@@ -1,0 +1,42 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Raw CSV data stored in S3 and queried through Athena
+    database: awsdatacatalog
+    schema: practice
+
+    tables:
+      - name: sample_table
+        description: Raw industry dataset loaded from CSV
+
+        columns:
+          - name: year
+            description: Reporting year
+
+          - name: industry_aggregation_nzsioc
+            description: Industry aggregation level
+
+          - name: industry_code_nzsioc
+            description: Industry code
+
+          - name: industry_name_nzsioc
+            description: Industry name
+
+          - name: units
+            description: Measurement units
+
+          - name: variable_code
+            description: Variable code
+
+          - name: variable_name
+            description: Variable name
+
+          - name: variable_category
+            description: Variable category
+
+          - name: value
+            description: Metric value
+
+          - name: industry_code_anzsic06
+            description: ANZSIC06 industry classification

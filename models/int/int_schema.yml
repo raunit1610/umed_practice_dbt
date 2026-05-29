@@ -1,0 +1,7 @@
+version: 2
+
+models:
+  - name: int_sample_table
+
+    columns:
+      - name: value_band

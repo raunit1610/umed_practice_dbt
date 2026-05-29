@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: dw_sample_table
+    description: Analytics-ready warehouse model
+
+    columns:
+      - name: year
+        tests:
+          - not_null
+
+      - name: industry_name_nzsioc
+        tests:
+          - not_null
+
+      - name: total_value
+        tests:
+          - not_null
